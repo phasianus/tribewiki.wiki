@@ -1,3 +1,4 @@
-event: one point in time
+*event*: something that happend at one _time range_
 
+*time range*:  we know that something happend between two time points
 
